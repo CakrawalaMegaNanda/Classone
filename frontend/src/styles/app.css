@@ -1,0 +1,78 @@
+/* Import Font Inter (Standard Modern UI) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================================
+   🎨 THEME CONFIGURATION (Professional Blue)
+   ========================================= */
+:root {
+  --primary: #2563eb;       /* Blue 600 - Warna Utama */
+  --primary-dark: #1e40af;  /* Blue 800 - Warna Hover */
+  --secondary: #64748b;     /* Slate 500 - Warna Sekunder */
+  --bg-body: #f1f5f9;       /* Slate 100 - Background Halaman (Soft) */
+  --bg-sidebar: #0f172a;    /* Slate 900 - Background Sidebar (Dark) */
+  --text-main: #1e293b;     /* Slate 800 - Teks Utama */
+  --text-muted: #64748b;    /* Slate 500 - Teks Pendukung */
+}
+
+/* =========================================
+   🌍 GLOBAL STYLES
+   ========================================= */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-body);
+  color: var(--text-main);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* =========================================
+   ✨ UI ENHANCEMENTS
+   ========================================= */
+
+/* Scrollbar Keren (Chrome/Edge/Safari) */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent; 
+}
+::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 4px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: #94a3b8;
+}
+
+/* Smooth Transition untuk semua elemen interaktif */
+.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 200ms;
+}
+
+/* Efek Kaca (Glassmorphism) untuk Modal/Header */
+.glass {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Card Hover Effect */
+.hover-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.hover-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Sistem Akademik Sekolah",
+  "short_name": "Sistem Akademik",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "school-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
